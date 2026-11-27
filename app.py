@@ -134,6 +134,8 @@ def home():
         result = analyze_lead(business, message)
         telegram_sent = send_telegram_alert(business, result)
     return render_template_string(HTML_PAGE, business=business, message=message, result=result, telegram_sent=telegram_sent)
-
+ @app.route("/googlee038509d33f251b3.html")
+def google_verify():
+    return "google-site-verification: googlee038509d33f251b3.html"
 if __name__ == "__main__":
-    app.run(debug=True, port=5000)
+    app.run(debug=True, port=5000) 
